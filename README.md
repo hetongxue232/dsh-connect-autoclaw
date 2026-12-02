@@ -230,3 +230,11 @@ node benchmarks/shim-harness.mjs --window 4 --interval 400 # 优化组
 见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本项目自身 MIT。
 上游 406 门禁认知来自 GLMproxy；provider 装配形状参考 dsh-connect-zhipu；
 界面骨架与度量来自 dsh-connect-trae + dsh-connect-workbuddy（均为 MIT）。
+
+## Forge 侧栏验证
+
+这一段用于验证 DSH Forge 侧栏的 PR 跟踪能力：检查状态、评审意见、代码差异。
+
+- 提交后会开一个 draft PR
+- 侧栏应显示该 PR 的 checks（本仓库未配置 CI，所以会是空的）
+- 侧栏应能读到这里的 diff
